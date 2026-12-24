@@ -18,14 +18,3 @@ An end-to-end **unsupervised learning & customer segmentation** project on `Whol
 
 ![PCA Cluster Visualization](screenshots/02_results_visual.png)
 
-## Repository Structure
-```
-06-customer-clustering-pca/
-├── wholesale_customer_segmentation.ipynb   # Cleaned, staged Colab notebook
-├── README.md
-├── requirements.txt
-├── FREELANCE_DESCRIPTION.md
-└── screenshots/
-    ├── 01_title_card.png
-    └── 02_results_visual.png
-```
